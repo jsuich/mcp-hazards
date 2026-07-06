@@ -21,7 +21,7 @@ All tools validate inputs up front (latitude/longitude ranges, bounded radius/da
 Requires Python 3.11+.
 
 ```bash
-git clone <this-repo> mcp-hazards
+git clone https://github.com/jsuich/mcp-hazards.git
 cd mcp-hazards
 python3 -m venv .venv
 .venv/bin/pip install -e .
